@@ -1,0 +1,8 @@
+name: heatsink
+path: ./data/heatsink  # if data is not available at the given path, it will be downloaded
+splits_path: null # default splits path assumes a splits.json in the path folder above
+metadata_path: null  #normalization: zscore
+difficulty: medium
+out_deformation: False
+space: 3
+n_subsampled_nodes: 16000

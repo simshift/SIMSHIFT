@@ -1,0 +1,12 @@
+name: Transolver
+hparams:
+  latent_channels: 8
+  dropout_prob: 0.1
+  attn_dropout_prob: 0.1
+  transolver_base: 128
+  num_heads: 4
+  num_layers: 4
+  slice_base: 32
+  conditioning_mode: dit
+  conditioning_bn: false
+  conditioning_ln: true

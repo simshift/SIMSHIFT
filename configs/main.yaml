@@ -1,0 +1,23 @@
+defaults:
+  - _self_
+  - dataset: rolling  # rolling, forming, motor, heatsink
+  - model: gnn  # pointnet, gnn, transolver, upt, pointnet_large, transolver_large
+  - da_algorithm: dann  # deep_coral, cmd, dann
+  - training: default  # default, default_heatsink
+  - validation: default
+  - logging: wandb
+
+seed: 42
+output_path: ckpts_simshift_redesign_2/  # path where checkpoints are saved
+
+# defaults:
+#   - _self_
+#   - dataset: heatsink  # rolling, forming, motor, heatsink
+#   - model: transolver_large  # pointnet, gnn, transolver, upt, pointnet_large, transolver_large
+#   - da_algorithm: deep_coral  # deep_coral, cmd, dann
+#   - training: default_heatsink  # default, default_heatsink
+#   - validation: default
+#   - logging: wandb
+
+# seed: 42
+# output_path: ckpts_simshift_redesign_2/  # path where checkpoints are saved
